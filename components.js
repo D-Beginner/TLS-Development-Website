@@ -252,6 +252,7 @@
         </div>
         <div class="footer-bottom">
           <span>${CFG.copyright}</span>
+          <a href="privacy-policy.html" class="footer-privacy-link">Dasar Privasi / Privacy Policy</a>
         </div>
       </div>
     </footer>
@@ -661,6 +662,9 @@
           return NodeFilter.FILTER_REJECT;
         }
         if (p.closest('.lang-toggle')) return NodeFilter.FILTER_REJECT;
+        /* .no-i18n = content that is already bilingual on the page
+           (e.g. the privacy policy, which prints BM and EN side by side) */
+        if (p.closest('.no-i18n')) return NodeFilter.FILTER_REJECT;
         const t = n.textContent.trim();
         if (!t || !/[A-Za-z]{2,}/.test(t)) return NodeFilter.FILTER_REJECT;
         return NodeFilter.FILTER_ACCEPT;
@@ -725,6 +729,33 @@
     document.head.appendChild(style);
   }
 
+  /* Footer privacy-policy link — styled here so each page's own
+     stylesheet does not need editing. */
+  function injectFooterStyles() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .footer-bottom {
+        flex-wrap: wrap;
+        gap: 10px 24px;
+      }
+      .footer-privacy-link {
+        color: var(--color-text-muted, #5E7080);
+        font-size: 0.85rem;
+        transition: color 0.2s;
+      }
+      .footer-privacy-link:hover {
+        color: var(--color-gold, #C9943E);
+      }
+      @media (max-width: 600px) {
+        .footer-bottom {
+          flex-direction: column;
+          text-align: center;
+        }
+      }
+    `;
+    document.head.appendChild(style);
+  }
+
   function initLang() {
     injectLangStyles();
 
@@ -759,6 +790,7 @@
     // Inject Footer
     const footerRoot = document.getElementById('tls-footer');
     if (footerRoot) footerRoot.outerHTML = renderFooter();
+    injectFooterStyles();
 
     // Init shared behaviours
     initNavbarScroll();
