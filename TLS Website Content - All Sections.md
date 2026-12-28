@@ -2,7 +2,7 @@
 
 > Ready-to-use copy for web developer. Bilingual (English + Bahasa Melayu).
 > Each section maps to a page or section on the website.
-> WhatsApp sales line: +6013-431 5114
+> WhatsApp sales line: +6012-284 8211
 > Facebook: https://www.facebook.com/tlsdevelopment
 
 ---
@@ -37,7 +37,7 @@ EN: One of northern Malaysia's most trusted property developers — delivering q
 BM: Salah satu pemaju hartanah paling dipercayai di utara Malaysia — menyampaikan pembangunan kediaman dan komersial berkualiti di seluruh Kedah dan Perlis selama lebih 30 tahun.
 
 **CTA Buttons:**
-- WhatsApp Us / WhatsApp Kami → links to https://wa.me/60134315114
+- WhatsApp Us / WhatsApp Kami → links to https://wa.me/60122848211
 - View Projects / Lihat Projek → scrolls to projects section
 
 **Hero Stats Bar (3 columns):**
@@ -130,7 +130,7 @@ Hari ini, TLS Development diiktiraf sebagai salah satu pemaju yang paling diperc
 BM: Terokai pembangunan kediaman terkini kami yang kini boleh dibeli di seluruh Kedah dan Perlis.
 
 *Each "Now Selling" project gets its own individual project page.*
-*Pricing is NOT shown — all enquiries go to WhatsApp (+6013-431 5114).*
+*Pricing is NOT shown — all enquiries go to WhatsApp (+6012-284 8211).*
 
 ---
 
@@ -164,7 +164,7 @@ Pembangunan kediaman pegangan bebas yang terletak di tengah-tengah Bandar Pokok 
 - Strategic location in Pokok Sena / Lokasi strategik di Pokok Sena
 - Quality construction / Pembinaan berkualiti
 
-**CTA:** WhatsApp for pricing & details → https://wa.me/60134315114?text=Hi%20saya%20berminat%20dengan%20projek%20Pokok%20Sena
+**CTA:** WhatsApp for pricing & details → https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Pokok%20Sena
 
 ---
 
@@ -197,7 +197,7 @@ Pembangunan kediaman pegangan bebas di pusat Jejawi, Perlis yang menawarkan kehi
 - Quality finishings / Kemasan berkualiti
 - Spacious layout / Susun atur yang luas
 
-**CTA:** WhatsApp for pricing & details → https://wa.me/60134315114?text=Hi%20saya%20berminat%20dengan%20projek%20Jejawi
+**CTA:** WhatsApp for pricing & details → https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Jejawi
 
 ---
 
@@ -230,7 +230,7 @@ Pembangunan pegangan bebas eksklusif yang menampilkan banglo dan rumah berkembar
 - Generous land sizes / Saiz tanah yang luas
 - Peaceful neighbourhood / Kejiranan yang tenang
 
-**CTA:** WhatsApp for pricing & details → https://wa.me/60134315114?text=Hi%20saya%20berminat%20dengan%20projek%20Changloon
+**CTA:** WhatsApp for pricing & details → https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Changloon
 
 ---
 
@@ -262,7 +262,7 @@ Pembangunan pegangan bebas yang menawarkan campuran rumah teres dan berkembar di
 - Affordable quality / Kualiti mampu milik
 - Well-connected location / Lokasi yang mudah dihubungi
 
-**CTA:** WhatsApp for pricing & details → https://wa.me/60134315114?text=Hi%20saya%20berminat%20dengan%20Taman%20Rotan%20Indah
+**CTA:** WhatsApp for pricing & details → https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20Taman%20Rotan%20Indah
 
 ---
 
@@ -367,7 +367,7 @@ BM: Lebih 30 tahun dan 1,200+ rumah — legasi pembangunan berkualiti kami.
 **Subtext (EN):** Speak to our sales team for a personalised consultation.
 **Subtext (BM):** Hubungi pasukan jualan kami untuk konsultasi peribadi.
 
-**Button:** WhatsApp Us / WhatsApp Kami → https://wa.me/60134315114
+**Button:** WhatsApp Us / WhatsApp Kami → https://wa.me/60122848211
 
 ---
 
@@ -384,7 +384,7 @@ BM: Lebih 30 tahun dan 1,200+ rumah — legasi pembangunan berkualiti kami.
 | Office Address | No. A34, Tingkat Satu, Susuran Tandop, Kawasan Perusahaan Tandop Baru, 05400 Alor Setar, Kedah Darul Aman |
 | Phone (Mobile) | +6012-284 8211 |
 | Phone (Office) | +604-772 1211 |
-| WhatsApp (Sales) | +6013-431 5114 |
+| WhatsApp (Sales) | +6012-284 8211 |
 | Email | tlsdevelopmentsb@gmail.com |
 | Waze | https://waze.com/ul/hw1p6eg1w8 |
 | Facebook | https://www.facebook.com/tlsdevelopment |
@@ -393,7 +393,7 @@ BM: Lebih 30 tahun dan 1,200+ rumah — legasi pembangunan berkualiti kami.
 ### Primary CTA
 
 **WhatsApp Click-to-Chat Button:**
-Link: https://wa.me/60134315114?text=Hi%20saya%20berminat%20untuk%20bertanya%20tentang%20projek%20TLS%20Development
+Link: https://wa.me/60122848211?text=Hi%20saya%20berminat%20untuk%20bertanya%20tentang%20projek%20TLS%20Development
 Label (EN): Chat With Our Sales Team
 Label (BM): Sembang Dengan Pasukan Jualan Kami
 
@@ -424,7 +424,7 @@ Embed location: No. A34, Tingkat Satu, Susuran Tandop, 05400 Alor Setar, Kedah
 - Taman Rotan Indah (28 Units)
 
 ### Column 4 — Contact / Hubungi
-- WhatsApp: +6013-431 5114
+- WhatsApp: +6012-284 8211
 - Office: +604-772 1211
 - tlsdevelopmentsb@gmail.com
 - Facebook: /tlsdevelopment
@@ -449,7 +449,7 @@ Right: Company No. 232807-P
 | Platform | Link |
 |---|---|
 | Facebook | https://www.facebook.com/tlsdevelopment |
-| WhatsApp (Sales) | https://wa.me/60134315114 |
+| WhatsApp (Sales) | https://wa.me/60122848211 |
 | Instagram | *(to be provided if available)* |
 | TikTok | *(to be provided if available)* |
 
@@ -459,7 +459,7 @@ Right: Company No. 232807-P
 
 A floating WhatsApp button should appear on the bottom-right corner of every page.
 
-**Link:** https://wa.me/60134315114?text=Hi%20saya%20berminat%20untuk%20bertanya%20tentang%20projek%20TLS%20Development
+**Link:** https://wa.me/60122848211?text=Hi%20saya%20berminat%20untuk%20bertanya%20tentang%20projek%20TLS%20Development
 **Label on hover:** Chat with us / Sembang dengan kami
 **Icon:** WhatsApp green icon
 **Position:** Fixed, bottom-right, always visible

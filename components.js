@@ -27,10 +27,10 @@
      GLOBAL CONFIG — edit these to update site-wide
   ───────────────────────────────────────────── */
   const CFG = {
-    whatsapp:       'https://wa.me/60134315114',
+    whatsapp:       'https://wa.me/60122848211',
     waText:         'Hi saya berminat dengan projek TLS Development',
-    phone1:         '+6013-431 5114',
-    phone1href:     'tel:+60134315114',
+    phone1:         '+6012-284 8211',
+    phone1href:     'tel:+60122848211',
     phone2:         '+604-772 1211',
     phone2href:     'tel:+60472211211',
     phone3:         '+6012-284 8211',
