@@ -32,15 +32,15 @@
     phone1:         '+6012-284 8211',
     phone1href:     'tel:+60122848211',
     phone2:         '+604-772 1211',
-    phone2href:     'tel:+60472211211',
+    phone2href:     'tel:+6047721211',
     phone3:         '+6012-284 8211',
     phone3href:     'tel:+60122848211',
     email:          'tlsdevelopmentsb@gmail.com',
     address:        'No. A34, Tingkat Satu, Susuran Tandop, Kawasan Perusahaan Tandop Baru, 05400 Alor Setar, Kedah',
-    hours:          'Mon–Fri 9AM–5:30PM, Sat 9AM–1PM',
+    hours:          'Sun–Thu 9AM–6PM (Fri & Sat closed)',
     facebook:       'https://www.facebook.com/tlsdevelopment',
     copyright:      '© 2026 TLS Development Sdn Bhd. All Rights Reserved. | Company No. 232807-P',
-    ctaBgImage:     'https://img.craiyon.com/2026-03-21/T6Sh2aCKTpCmoZLH6LOaRw.webp',
+    ctaBgImage:     'IMAGES/COMPLETED/kota-damai-raynefield.jpg',
     logoMain:       'LOGO/TLS LOGO (NO BACKGROUND).png',
     logoKubang:     'LOGO/KUBANG ROTAN LOGO (NO BG).png',
   };
@@ -203,12 +203,13 @@
             <h4>Our Projects</h4>
             <ul style="list-style:none;display:flex;flex-direction:column;gap:12px;font-size:0.9rem;">
               <li style="font-weight:600;color:var(--color-text-main);margin-bottom:4px;">Now Selling</li>
-              <li><a href="taman-rotan-indah.html" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Rotan Indah (28 Units)</a></li>
               <li><a href="arunika-residency.html" style="color:var(--color-text-muted);transition:color 0.2s;">Arunika Residensi (76 Units)</a></li>
               <li style="font-weight:600;color:var(--color-text-main);margin-top:16px;margin-bottom:4px;">Upcoming</li>
-              <li><a href="${href('#projects')}" style="color:var(--color-text-muted);transition:color 0.2s;">Pokok Sena</a></li>
-              <li><a href="${href('#projects')}" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Hijirah Jejawi</a></li>
-              <li><a href="${href('#projects')}" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Seramak Api III</a></li>
+              <li><a href="pokok-sena.html" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Pokok Sena</a></li>
+              <li><a href="${href('#projects')}" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Semarak Api III</a></li>
+              <li style="font-weight:600;color:var(--color-text-main);margin-top:16px;margin-bottom:4px;">Sold Out</li>
+              <li><a href="taman-rotan-indah.html" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Rotan Indah (28 Units)</a></li>
+              <li><a href="taman-hijirah-jejawi.html" style="color:var(--color-text-muted);transition:color 0.2s;">Taman Hijrah Jejawi</a></li>
             </ul>
           </div>
 
@@ -400,6 +401,7 @@
     'Explore our residential developments — now selling and recently completed.':
       'Terokai pembangunan kediaman kami — kini dijual dan baru siap.',
     'Sold Out': 'Habis Dijual',
+    '54 Terrace & 22 Semi-D homes in Changlun, Kedah — from RM288,000.': '54 rumah teres & 22 rumah berkembar di Changlun, Kedah — dari RM288,000.',
     '28 homes in Kubang Rotan, Kedah — fully sold.': '28 unit rumah di Kubang Rotan, Kedah — habis dijual.',
     '42 homes in Jejawi, Perlis — fully sold, pending CCC.': '42 unit rumah di Jejawi, Perlis — habis dijual, menunggu CCC.',
 
@@ -445,7 +447,7 @@
     'Email': 'E-mel',
     'Taman Rotan Indah (28 Units)': 'Taman Rotan Indah (28 Unit)',
     'Arunika Residensi (76 Units)': 'Arunika Residensi (76 Unit)',
-    'Mon–Fri 9AM–5:30PM, Sat 9AM–1PM': 'Isnin–Jumaat 9PG–5:30PTG, Sabtu 9PG–1PTG',
+    'Sun–Thu 9AM–6PM (Fri & Sat closed)': 'Ahad–Khamis 9PG–6PTG (Jumaat & Sabtu tutup)',
     '© 2026 TLS Development Sdn Bhd. All Rights Reserved. | Company No. 232807-P':
       '© 2026 TLS Development Sdn Bhd. Hak Cipta Terpelihara. | No. Syarikat 232807-P',
 
@@ -602,7 +604,7 @@
     'Peaceful kampung setting with modern amenities': 'Suasana kampung yang tenang dengan kemudahan moden',
     'See the latest construction updates from our site.': 'Lihat kemas kini pembinaan terkini dari tapak kami.',
 
-    /* ---- Taman Hijirah Jejawi ---- */
+    /* ---- Taman Hijrah Jejawi ---- */
     'Pending CCC': 'Menunggu CCC',
     'Enquire Upcoming Projects': 'Tanya Projek Akan Datang',
     'View Site Progress': 'Lihat Perkembangan Tapak',
@@ -615,7 +617,7 @@
     '2 units · Sold Out': '2 unit · Habis Dijual',
     '2-storey terrace · 10 units · Sold Out': 'Teres 2 tingkat · 10 unit · Habis Dijual',
     'RM298,000 – RM389,100 · Sold Out': 'RM298,000 – RM389,100 · Habis Dijual',
-    'Why Taman Hijirah Jejawi': 'Mengapa Taman Hijirah Jejawi',
+    'Why Taman Hijrah Jejawi': 'Mengapa Taman Hijrah Jejawi',
     'A modern, freehold Malay Reserve township in the heart of Kangar, Perlis.':
       'Perumahan Rezab Melayu pegangan bebas yang moden di tengah-tengah Kangar, Perlis.',
     'Rezab Melayu & Freehold': 'Rezab Melayu & Pegangan Bebas',
@@ -633,18 +635,18 @@
     'Mature Township': 'Perumahan Matang',
     'An established neighbourhood surrounded by a full range of daily amenities and community facilities.':
       'Kejiranan mapan yang dikelilingi pelbagai kemudahan harian dan fasiliti komuniti.',
-    'Located in Taman Hijirah, Jejawi — minutes from Kangar town and its full range of amenities.':
-      'Terletak di Taman Hijirah, Jejawi — beberapa minit dari pekan Kangar dan pelbagai kemudahannya.',
-    'From paddy field to completed homes — the making of Taman Hijirah Jejawi.':
-      'Dari sawah padi ke rumah siap — perjalanan pembinaan Taman Hijirah Jejawi.'
+    'Located in Taman Hijrah, Jejawi — minutes from Kangar town and its full range of amenities.':
+      'Terletak di Taman Hijrah, Jejawi — beberapa minit dari pekan Kangar dan pelbagai kemudahannya.',
+    'From paddy field to completed homes — the making of Taman Hijrah Jejawi.':
+      'Dari sawah padi ke rumah siap — perjalanan pembinaan Taman Hijrah Jejawi.'
   };
 
   /* Page <title> per language — keyed by the English <title> */
   const BM_TITLES = {
-    'TLS Development | Comfortable Living, Made Simple.': 'TLS Development | Kehidupan Selesa, Dipermudahkan.',
+    'TLS Development | Pemaju Perumahan Kedah & Perlis': 'TLS Development | Pemaju Perumahan Kedah & Perlis',
     'About Us | TLS Development Sdn Bhd': 'Tentang Kami | TLS Development Sdn Bhd',
-    'Taman Rotan Indah | TLS Development': 'Taman Rotan Indah | TLS Development',
-    'Taman Hijirah Jejawi | TLS Development (Sold Out)': 'Taman Hijirah Jejawi | TLS Development (Habis Dijual)'
+    'Taman Rotan Indah | TLS Development (Sold Out)': 'Taman Rotan Indah | TLS Development (Habis Dijual)',
+    'Taman Hijrah Jejawi | TLS Development (Sold Out)': 'Taman Hijrah Jejawi | TLS Development (Habis Dijual)'
   };
 
   const LANG_KEY = 'tls-lang';
