@@ -1,7 +1,9 @@
 <html lang="en" vid="0"><head vid="1">
     <meta charset="UTF-8" vid="2">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" vid="3">
-    <title vid="4">TLS Development | Comfortable Living, Made Simple.</title>
+    <title vid="4">TLS Development | Pemaju Perumahan Kedah &amp; Perlis</title>
+    <meta name="description" content="Pemaju perumahan di Alor Setar sejak 1992. Rumah teres dan berkembar setingkat di Changlun, Pokok Sena dan Perlis.">
+    <link rel="canonical" href="https://www.tlsdevelopment.com.my/">
     <link rel="preconnect" href="https://fonts.googleapis.com" vid="5">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" vid="6">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet" vid="7">
@@ -940,7 +942,7 @@
         /* Now Selling - Project Cards Grid */
         .now-selling-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 420px));
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 32px;
             max-width: 1100px;
             margin: 0 auto;
@@ -1103,7 +1105,10 @@
         /* Upcoming Projects Grid */
         .upcoming-projects-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            grid-template-columns: repeat(2, 1fr);
             gap: 32px;
             margin-bottom: 32px;
         }
@@ -1242,7 +1247,7 @@
         .cta-banner {
             background:
                 linear-gradient(135deg, rgba(168, 120, 48, 0.75) 0%, rgba(201, 148, 62, 0.65) 50%, rgba(140, 100, 30, 0.80) 100%),
-                url('https://img.craiyon.com/2026-03-21/T6Sh2aCKTpCmoZLH6LOaRw.webp') center/cover no-repeat;
+                url('IMAGES/COMPLETED/kota-damai-raynefield.jpg') center/cover no-repeat;
             padding: 80px 0;
             text-align: center;
             margin: 80px 0;
@@ -1639,6 +1644,18 @@
             <!-- Project Cards Grid -->
             <div class="now-selling-grid" vid="now-selling-grid">
 
+                <!-- Card: Arunika Residensi (Now Selling) -->
+                <a href="arunika-residency.html" class="now-selling-card" style="text-decoration: none;" vid="ns-card-arunika">
+                    <div class="now-selling-card-inner" style="background-image: url('IMAGES/ARUNIKA RESIDENCY/semi-d-render.jpg');">
+                        <div style="position:absolute; top:16px; right:16px; z-index:2; background:#C9943E; color:#fff; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:6px 14px; border-radius:999px;">Now Selling</div>
+                        <img src="IMAGES/ARUNIKA RESIDENCY/logo.png" alt="Arunika Residensi Logo" class="now-selling-card-logo" style="max-width: 500px; max-height: none; width: 150%; margin: -40px 0 -20px; filter: drop-shadow(0 0 1px #7a5212);">
+                        <div class="now-selling-card-info">
+                            <div class="now-selling-card-title">Arunika Residensi</div>
+                            <div class="now-selling-card-desc">54 Terrace &amp; 22 Semi-D homes in Changlun, Kedah — from RM288,000.</div>
+                        </div>
+                    </div>
+                </a>
+
                 <!-- Card: Taman Rotan Indah -->
                 <a href="taman-rotan-indah.html" class="now-selling-card" style="text-decoration: none;" vid="ns-card-1">
                     <div class="now-selling-card-inner" style="background-image: url('OTHER PHOTO/Taman Rotan Indah illustration.jpg');">
@@ -1651,13 +1668,13 @@
                     </div>
                 </a>
 
-                <!-- Card: Taman Hijirah Jejawi (Sold Out — past project) -->
+                <!-- Card: Taman Hijrah Jejawi (Sold Out — past project) -->
                 <a href="taman-hijirah-jejawi.html" class="now-selling-card" style="text-decoration: none;" vid="ns-card-jejawi">
                     <div class="now-selling-card-inner" style="background-image: url('IMAGES/JEJAWI/hero-completed.jpg');">
                         <div style="position:absolute; top:16px; right:16px; z-index:2; background:#1C3545; color:#fff; font-size:11px; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:6px 14px; border-radius:999px;">Sold Out</div>
-                        <img src="LOGO/logo-jejawi.svg" alt="Taman Hijirah Jejawi Logo" class="now-selling-card-logo">
+                        <img src="LOGO/logo-jejawi.svg" alt="Taman Hijrah Jejawi Logo" class="now-selling-card-logo">
                         <div class="now-selling-card-info">
-                            <div class="now-selling-card-title">Taman Hijirah Jejawi</div>
+                            <div class="now-selling-card-title">Taman Hijrah Jejawi</div>
                             <div class="now-selling-card-desc">42 homes in Jejawi, Perlis — fully sold, pending CCC.</div>
                         </div>
                     </div>
@@ -1688,26 +1705,15 @@
                     </div>
                 </a>
 
-                <!-- Card 2: Arunika Residensi (Changlun Phase 2) -->
-                <a href="arunika-residency.html" class="upcoming-project-card" style="text-decoration: none; padding: 0; position: relative; overflow: hidden;" vid="upcoming-card-arunika">
-                    <div style="position: absolute; inset: 0; background-image: url('IMAGES/ARUNIKA RESIDENCY/semi-d-render.png'); background-size: cover; background-position: center;"></div>
-                    <div style="position: absolute; inset: 0; background: rgba(255,255,255,0.78); transition: background 0.4s ease;" class="pokok-sena-overlay"></div>
-                    <div style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 28px 20px;">
-                        <img src="IMAGES/ARUNIKA RESIDENCY/logo.png" alt="Arunika Residensi" style="max-width: 500px; width: 90%; margin-bottom: 12px; transition: filter 0.4s ease, transform 0.4s ease;" class="pokok-sena-logo">
-                        <h4 style="margin-bottom: 8px; transition: color 0.4s ease;" class="pokok-sena-title">Arunika Residensi</h4>
-                        <p vid="upcoming-desc-arunika" style="transition: color 0.4s ease; text-align: center;" class="pokok-sena-desc">76 Units &nbsp;·&nbsp; Freehold<br>Teres &amp; Berkembar Setingkat<br>Changlun, Kedah</p>
-                    </div>
-                </a>
-
-                <!-- Card 3: Taman Seramak Api III -->
+                <!-- Card 2: Taman Semarak Api III -->
                 <div class="upcoming-project-card" vid="upcoming-card-3">
-                    <img src="LOGO/logo-seramak-api.svg" alt="Seramak Api" vid="upcoming-img-3">
+                    <img src="LOGO/logo-seramak-api.svg" alt="Semarak Api" vid="upcoming-img-3">
                     <div class="upcoming-card-body">
                         <div class="upcoming-project-badge" vid="upcoming-badge-3">Coming Soon</div>
-                        <h4 vid="upcoming-title-3">Taman Seramak Api III</h4>
-                        <p vid="upcoming-desc-3">39 Units &nbsp;·&nbsp; Freehold<br>Bungalow &amp; Semi-D<br>Changloon, Kedah</p>
+                        <h4 vid="upcoming-title-3">Taman Semarak Api III</h4>
+                        <p vid="upcoming-desc-3">39 Units &nbsp;·&nbsp; Freehold<br>Bungalow &amp; Semi-D<br>Changlun, Kedah</p>
                     </div>
-                    <a href="https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Changloon" class="upcoming-project-link" target="_blank" vid="upcoming-link-3">📩 Register Interest</a>
+                    <a href="https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Changlun" class="upcoming-project-link" target="_blank" vid="upcoming-link-3">📩 Register Interest</a>
                 </div>
             </div>
         </div>
@@ -1836,19 +1842,19 @@
 
                 <div class="project-card" vid="80">
                     <div class="card-img-wrap" vid="82">
-                        <img src="LOGO/logo-seramak-api.svg" alt="Taman Seramak Api III" vid="83">
+                        <img src="LOGO/logo-seramak-api.svg" alt="Taman Semarak Api III" vid="83">
                     </div>
                     <div class="card-content" vid="84">
                         <div class="card-badge" vid="81">Pending Approval</div>
-                        <h3 class="card-title" vid="85">Taman Seramak Api III</h3>
+                        <h3 class="card-title" vid="85">Taman Semarak Api III</h3>
                         <ul class="card-features" vid="86">
                             <li vid="87">39 Units (Bungalow & Semi-D)</li>
                             <li vid="88">Freehold</li>
                             <li vid="89">Pitched-Roof Design</li>
-                            <li vid="90">Changloon, Kedah</li>
+                            <li vid="90">Changlun, Kedah</li>
                         </ul>
                         <div class="card-action" vid="91">
-                            <a href="https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Changloon" class="btn btn-whatsapp" vid="92">WhatsApp Us</a>
+                            <a href="https://wa.me/60122848211?text=Hi%20saya%20berminat%20dengan%20projek%20Changlun" class="btn btn-whatsapp" vid="92">WhatsApp Us</a>
                         </div>
                     </div>
                 </div>
@@ -2086,5 +2092,5 @@
 
     <!-- PAGE IDENTIFIER + SHARED COMPONENTS -->
     <script>window.TLS_PAGE = 'home';</script>
-    <script src="components.js?v=5"></script>
+    <script src="components.js?v=6"></script>
 </body></html>
