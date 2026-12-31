@@ -222,3 +222,5 @@ form.calc{padding:0;border:0;background:none;border-radius:0}
 .key .wide{grid-column:1/-1;grid-template-columns:auto auto 1fr}.key .wide span{grid-column:auto}.key .x{background:#77736a}
 #sp.x .lot:not(.x),#sp.x .nums text:not(.nx),#sp.t .b.lot,#sp.b .t.lot{opacity:.22}#sp.b .nt.nx{opacity:.22}
 .held{display:inline-block;margin-left:8px;padding:3px 12px;background:#6d6a62;color:#fff;font:500 16px/1.4 Jost,sans-serif;letter-spacing:0;vertical-align:middle}
+/* registration page: menu the same beige as its top bar */
+.book .top nav{background:var(--beige)}
