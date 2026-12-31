@@ -60,7 +60,7 @@ const TLS = {
     <a class="logo" href="index.html"><img src="LOGO/tls-logo-3d.webp" width="480" height="469" alt=""><span class="nama">TLS Development Sdn Bhd</span></a>
     <nav id="nav">${link('index.html', 'Utama', 'Home')}<div class="drop" id="drop"><button type="button" aria-expanded="false">${t('Projek', 'Projects')}</button><div>
       ${t('Kini dijual', 'Now selling', 'b')}<a href="arunika-residency.html">Taman Semarak Api (Changlun)</a>
-      ${t('Akan datang', 'Coming soon', 'b')}<a href="pokok-sena.html">Taman Pokok Sena</a><a href="index.html#akan-datang">Taman Semarak Api III</a><a href="taman-sepadu-kangar.html">Taman Sepadu Kangar</a>
+      ${t('Akan datang', 'Coming soon', 'b')}<a href="pokok-sena.html">Taman Pokok Sena</a><a href="taman-semarak-api-3.html">Taman Semarak Api III</a><a href="taman-sepadu-kangar.html">Taman Sepadu Kangar</a>
       ${t('Dalam pembinaan', 'Ongoing', 'b')}<a href="arunika-residency.html">Taman Semarak Api (Changlun)</a><a href="taman-rotan-indah.html">Taman Rotan Indah</a>
       ${t('Siap', 'Completed', 'b')}<a href="taman-hijirah-jejawi.html">Taman Hijrah</a>${link('about.html#completed', 'Antara projek siap', 'Some of our completed projects')}</div></div>${link('about.html', 'Tentang kami', 'About us')}${link(document.body.classList.contains('tentang') ? 'index.html#hubungi' : '#hubungi', 'Hubungi kami', 'Contact us')}<button class="lang" id="lang" type="button">English</button></nav>
     <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">${icon.menu}</button>
