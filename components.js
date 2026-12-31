@@ -28,7 +28,7 @@ const TLS = {
   const FORM = `<form id="borang" class="borang" novalidate>
 <div><label for="nama" data-en="Name">Nama</label><div class="joined"><select id="gelaran" name="gelaran" aria-label="Gelaran / Title"><option value="Encik" data-en="Mr">Encik</option><option value="Puan" data-en="Mrs">Puan</option><option value="Cik" data-en="Miss">Cik</option><option value="Tuan Haji" data-en="Haji">Tuan Haji</option><option value="Puan Hajah" data-en="Hajah">Puan Hajah</option><option value="Dr." data-en="Dr.">Dr.</option><option value="Dato’ / Datuk">Dato’ / Datuk</option><option value="Datin">Datin</option></select><input type="text" id="nama" name="nama" autocomplete="name" required></div></div>
 <div><label for="telefon" data-en="Phone number">Nombor telefon</label><div class="joined"><span class="pre" aria-hidden="true">+60</span><input type="tel" id="telefon" name="telefon" autocomplete="tel-national" inputmode="tel" placeholder="12-345 6789" required></div></div>
-<div><label for="pilih-projek" data-en="Project">Projek</label><select id="pilih-projek" name="projek"><option value="arunika">Taman Semarak Api, Changlun (Arunika Residensi)</option><option value="pokok-sena">Taman Pokok Sena</option><option value="sepadu-kangar">Taman Sepadu Kangar, Perlis</option></select></div>
+<div><label for="pilih-projek" data-en="Project">Projek</label><select id="pilih-projek" name="projek"><option value="arunika">Taman Semarak Api, Changlun (Arunika Residensi)</option><option value="pokok-sena">Taman Pokok Sena</option><option value="semarak-api-3">Taman Semarak Api III, Changlun</option><option value="sepadu-kangar">Taman Sepadu Kangar, Perlis</option></select></div>
 <fieldset><legend data-en="I would like to">Saya mahu</legend>
 <label class="opt"><input type="radio" name="tujuan" value="Lawati tapak" checked><span data-en="Visit the site">Lawati tapak</span></label>
 <label class="opt"><input type="radio" name="tujuan" value="Tempah unit"><span data-en="Book a unit">Tempah unit</span></label>
@@ -121,6 +121,10 @@ const TLS = {
     const f = document.getElementById('borang'), m = document.getElementById('mesej'), p = f.projek;
     const pick = new URLSearchParams(location.search).get('projek') || body.dataset.book;
     if ([...p.options].some(o => o.value === pick)) p.value = pick;
+    // Taman Semarak Api III is not open for booking yet: hide "Book a unit" while it is selected
+    const unit = f.querySelector('[value="Tempah unit"]');
+    const soon = () => { const no = p.value === 'semarak-api-3'; unit.closest('label').style.display = no ? 'none' : ''; if (no && unit.checked) f.tujuan[0].checked = true; };
+    p.addEventListener('change', soon); soon();
     const en = () => document.documentElement.lang === 'en';
     const say = (html, ok) => { m.hidden = false; m.className = ok ? 'ok' : ''; m.style.color = ok ? '' : '#a3231c'; m.innerHTML = html; };
     // 012-345 6789, 12 345 6789 and +60 12... all become +60 12-345 6789
@@ -142,7 +146,7 @@ const TLS = {
       say((en() ? 'WhatsApp is opening. Press send there so we receive your request. ' : 'WhatsApp sedang dibuka. Tekan hantar di sana supaya kami menerima permintaan anda. ') + '<a target="_blank" rel="noopener" href="' + url + '">' + (en() ? 'Open WhatsApp again' : 'Buka WhatsApp sekali lagi') + '</a>', true);
       window.open(url, '_blank', 'noopener');
     });
-    document.querySelectorAll('[data-projek]').forEach(a => a.addEventListener('click', () => { p.value = a.dataset.projek; }));
+    document.querySelectorAll('[data-projek]').forEach(a => a.addEventListener('click', () => { p.value = a.dataset.projek; soon(); }));
   }
 
   // Arunika 3D tour: plays inside the page. It starts loading quietly when the visitor gets near, and shows when the picture is pressed.
