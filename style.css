@@ -224,3 +224,5 @@ form.calc{padding:0;border:0;background:none;border-radius:0}
 .held{display:inline-block;margin-left:8px;padding:3px 12px;background:#6d6a62;color:#fff;font:500 16px/1.4 Jost,sans-serif;letter-spacing:0;vertical-align:middle}
 /* registration page: menu the same beige as its top bar */
 .book .top nav{background:var(--beige)}
+/* three social buttons: names stay on one line */
+.contact .social .btn{flex:1 1 auto;max-width:none;white-space:nowrap;padding-inline:14px;gap:8px}
